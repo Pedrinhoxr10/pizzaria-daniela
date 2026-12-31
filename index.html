@@ -202,15 +202,16 @@ ul,ol{margin:0;padding:0;list-style:none}
   .facts{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}
 }
 @media(min-width:1000px){.hero{min-height:400px}.hero-title{font-size:80px}}
+@media(min-width:760px){.hero{align-items:stretch}.hero-copy{display:flex;flex-direction:column;align-items:flex-start}.hero-title{margin-top:auto;padding-top:24px}}
 /* celular: mesmo desenho do computador — foto à direita com degradê; saudação no topo, título no meio e botão embaixo, tudo na coluna escura */
 @media(max-width:759px){
   .hero{min-height:310px;align-items:stretch}
   .hero-media{width:62%}
   .hero-media img{object-position:42% center}
-  .hero-media::after{background:linear-gradient(90deg,var(--dark-2) 0%,rgba(38,34,30,.9) 18%,rgba(38,34,30,.4) 38%,rgba(38,34,30,0) 60%),linear-gradient(0deg,rgba(38,34,30,.55),rgba(38,34,30,0) 38%)}
-  .hero-copy{max-width:50%;padding:18px 0 20px 18px;display:flex;flex-direction:column;align-items:flex-start}
+  .hero-media::after{background:linear-gradient(90deg,var(--dark-2) 0%,rgba(38,34,30,.94) 22%,rgba(38,34,30,.62) 42%,rgba(38,34,30,.18) 62%,rgba(38,34,30,0) 78%),linear-gradient(0deg,rgba(38,34,30,.55),rgba(38,34,30,0) 38%)}
+  .hero-copy{max-width:62%;padding:18px 0 20px 18px;display:flex;flex-direction:column;align-items:flex-start}
   .hero-hi{font-size:12.5px;max-width:150px}
-  .hero-title{margin:auto 0;padding:14px 0;font-size:clamp(28px,8.2vw,36px);line-height:1.02}
+  .hero-title{margin:auto 0;padding:14px 0;font-size:clamp(34px,10vw,44px);line-height:1}
   .hero-cta{margin-top:0;padding:0 16px;font-size:13px}
 }
 
