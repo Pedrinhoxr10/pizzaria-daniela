@@ -202,6 +202,18 @@ ul,ol{margin:0;padding:0;list-style:none}
   .facts{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}
 }
 @media(min-width:1000px){.hero{min-height:400px}.hero-title{font-size:80px}}
+/* celular: texto numa coluna estreita à esquerda e a pizza livre à direita (igual ao computador) */
+@media(max-width:759px){
+  .hero{min-height:320px}
+  .hero-media{width:54%}
+  .hero-media img{object-position:62% center}
+  .hero-media::after{background:linear-gradient(90deg,var(--dark-2) 0%,rgba(38,34,30,.6) 14%,rgba(38,34,30,0) 40%),linear-gradient(0deg,rgba(38,34,30,.5),rgba(38,34,30,0) 35%)}
+  .hero{align-items:stretch}
+  .hero-copy{max-width:50%;padding:18px 0 20px 18px;display:flex;flex-direction:column}
+  .hero-hi{font-size:12.5px}
+  .hero-title{margin-top:auto;padding-top:18px;font-size:clamp(30px,8.4vw,38px);line-height:1.02}
+  .hero-cta{padding:0 16px;font-size:13px}
+}
 
 /* ---------- categorias (ícones circulares) ---------- */
 .tabs{position:sticky;top:0;z-index:35;margin-top:6px;background:rgba(243,238,228,.9);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 1px 0 var(--line);transition:opacity .3s}
