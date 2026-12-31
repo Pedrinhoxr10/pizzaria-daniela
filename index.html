@@ -644,6 +644,69 @@ body.closed .bn-ring{background:var(--ink-3);box-shadow:0 0 0 5px var(--paper-2)
 .pf-foot .pf-cancel{flex:0 0 auto}
 @media(max-width:560px){.pf-photo{grid-template-columns:1fr}.pf-prev{width:100%;aspect-ratio:16/9}.pf-foot{flex-wrap:wrap}.pf-foot .btn.primary{flex-basis:100%;order:-1}.pf-foot .pf-del,.pf-foot .pf-cancel{flex:1}}
 .splash .sp-skip:focus-visible{outline:2px solid var(--tomato-l);outline-offset:2px}
+/* modo mesa (cliente) */
+.mesabar{position:relative;z-index:39;background:var(--dark-2);color:var(--on-dark);border-top:1px solid var(--line-dark);border-bottom:1px solid var(--line-dark)}
+.mesabar[hidden]{display:none}
+.mesabar .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.mb-t{display:flex;flex-direction:column;gap:3px}
+.mb-n{display:inline-flex;align-items:center;gap:8px;font:600 21px/1 var(--f-head);color:var(--gold)}
+.mb-n svg{width:19px;height:19px}
+.mb-t small{font-size:12.5px;color:var(--on-dark-2)}
+.mb-a{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.mb-a .btn svg{width:15px;height:15px}
+.mb-x{font-size:12.5px;color:var(--on-dark-2);padding:6px 2px}
+.mesabox .mb-big{font:600 30px/1.1 var(--f-head);margin-top:4px;color:var(--ink)}
+.tabsum{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:18px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--r-card);box-shadow:var(--sh-1)}
+.tabsum .price{display:block;font-size:24px;margin-top:4px}
+.tabsum small{color:var(--ink-3);font-size:12.5px}
+/* modo mesa (painel) */
+.tk-mesa{font-size:11.5px;letter-spacing:.08em}
+.calls{display:grid;gap:10px;margin-bottom:18px}
+.call{display:flex;align-items:center;gap:12px;padding:12px 14px 12px 12px;background:#fff;border-radius:12px;box-shadow:var(--sh-1);border-left:4px solid var(--amber)}
+.call.conta{border-left-color:var(--olive)}
+.call>div{flex:1;min-width:0}
+.call b{display:block;font-size:15px}
+.call small{color:var(--ink-3);font-size:12.5px}
+.call-ic{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(183,121,31,.14);color:var(--amber);flex:none;animation:ring 1.8s var(--ease) infinite}
+.call.conta .call-ic{background:rgba(61,106,58,.12);color:var(--olive);animation:none}
+.call-ic svg{width:19px;height:19px}
+@keyframes ring{0%,55%,100%{transform:none}8%,24%{transform:rotate(-12deg)}16%,32%{transform:rotate(12deg)}}
+.tabs-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.adm-h2{font:600 28px/1.1 var(--f-head);letter-spacing:-.01em}
+.tabs-h p{font-size:14px;margin-top:4px;max-width:62ch}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.tcard{display:flex;flex-direction:column;background:#fff;border-radius:14px;box-shadow:var(--sh-1);border-top:4px solid var(--gold);overflow:hidden;transition:box-shadow .3s}
+.tcard.calling{border-top-color:var(--amber);box-shadow:0 0 0 2px rgba(183,121,31,.4),var(--sh-1)}
+.tc-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 10px;border-bottom:1px solid var(--line)}
+.tc-n{font:600 26px/1 var(--f-head)}
+.tc-h span{font-size:12.5px}
+.tc-ords{padding:4px 16px;flex:1}
+.tc-ords>li{padding:10px 0;border-bottom:1px dashed var(--line-2)}
+.tc-ords>li:last-child{border-bottom:0}
+.tc-oh{display:flex;align-items:center;gap:8px;font-size:14px}
+.tc-nm{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tc-oh .tag{font-size:9.5px;padding:4px 8px;flex:none}
+.tc-v{margin-left:auto;font-weight:600;flex:none}
+.tc-ords ul{margin-top:4px;font-size:13px;color:var(--ink-2)}
+.tc-ords ul small{color:var(--ink-3)}
+.tc-warn{margin:0 16px 10px;padding:8px 10px;border-radius:10px;background:rgba(183,121,31,.12);color:#7A5410;font-size:12.5px;font-weight:600}
+.tc-f{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 16px 14px;background:var(--paper-2);border-top:1px solid var(--line)}
+.tc-f>div:first-child{display:flex;flex-direction:column}
+.tc-f .price{font-size:21px}
+.tc-acts{display:flex;gap:8px;flex-wrap:wrap}
+.tc-empty{padding:26px 24px;background:#fff;border-radius:14px;box-shadow:var(--sh-1)}
+.tc-empty h3{font:700 19px/1.2 var(--f-sans)}
+.tc-empty p{margin-top:6px;font-size:14px}
+.qr-panel{margin-top:22px}
+.qr-ctl{display:flex;align-items:flex-end;gap:10px}
+.qr-ctl .field{width:84px}
+.qr-ctl .field>span{margin-bottom:4px}
+.qr-ctl .field input{min-height:36px;padding:6px 10px;font-family:var(--f-mono)}
+.qr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;padding:18px 20px}
+.qr{margin:0;padding:12px;background:#fff;border:1px dashed var(--line-2);border-radius:12px;text-align:center}
+.qr img{width:100%;max-width:150px;aspect-ratio:1;display:block;margin:0 auto;background:var(--paper-2);border-radius:6px}
+.qr figcaption b{display:block;margin-top:8px;font:600 19px/1 var(--f-head)}
+.qr figcaption small{display:block;margin-top:4px;font-size:10.5px;color:var(--ink-3);word-break:break-all}
 /* switch em pílula */
 .sw{position:relative;width:46px;height:26px;border-radius:var(--r-pill);background:rgba(27,25,22,.18);transition:background .3s;flex:none;vertical-align:middle}
 .sw::after{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(20,12,6,.3);transition:transform .4s var(--ease)}
@@ -732,6 +795,13 @@ body.closed .bn-ring{background:var(--ink-3);box-shadow:0 0 0 5px var(--paper-2)
    ========================================================= */
 
 const DB_KEY = 'pd.db.v1', CART_KEY = 'pd.cart.v1', CUST_KEY = 'pd.customer.v1', JUST_KEY = 'pd.just';
+const MESA_KEY = 'pd.mesa', MINE_KEY = 'pd.mine.v1';
+// modo mesa: o QR code de cada mesa abre o cardápio com ?mesa=N (fica guardado nesta aba)
+(function () { try { const m = String(new URLSearchParams(location.search).get('mesa') || '').replace(/\D/g, '').slice(0, 3); if (m && +m > 0) sessionStorage.setItem(MESA_KEY, String(+m)); } catch (e) {} })();
+const curMesa = () => { try { return sessionStorage.getItem(MESA_KEY) || ''; } catch (e) { return ''; } };
+// pedidos feitos neste aparelho (para quem pede na mesa sem informar WhatsApp)
+const loadMine = () => { try { return JSON.parse(localStorage.getItem(MINE_KEY)) || []; } catch (e) { return []; } };
+const addMine = id => { const m = loadMine(); if (!m.includes(id)) { m.push(id); localStorage.setItem(MINE_KEY, JSON.stringify(m.slice(-60))); } };
 const CATALOG_REV = 2; // suba este número ao trocar fotos/itens do seed
 
 /* ---------- helpers ---------- */
@@ -784,6 +854,8 @@ const WD3 = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
 const IMG = (id, w = 520, h = 390) => `https://images.unsplash.com/photo-${id}?w=${w}&h=${h}&fit=crop&q=70&auto=format`;
 
 const ICON = {
+  bell: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>',
+  table: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5h18M6 9.5V20M18 9.5V20M7.5 9.5 9 5h6l1.5 4.5"/></svg>',
   pen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5l4 4M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19z"/></svg>',
   trash: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13M10 11v5.5M14 11v5.5"/></svg>',
   bag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M4 8h16l-1.2 12H5.2z"/><path d="M8.5 8V6a3.5 3.5 0 0 1 7 0v2"/></svg>',
@@ -925,11 +997,17 @@ function seed() {
         items: [{ name: 'Pizza Grande · meio a meio', detail: '½ Portuguesa / ½ Frango com Catupiry', note: 'Sem ervilha', qty: 1, unit: 5990, refs: ['portuguesa', 'frango'] }],
         subtotal: 5990, fee: 700, total: 6690, payment: { method: 'cash', changeFor: 10000, change: 3310 }, status: 'preparo',
         history: [{ s: 'recebido', at: t(14) }, { s: 'preparo', at: t(11) }] },
+      { id: uid(), num: '003', createdAt: t(26), customer: { name: 'Carla', phone: '' }, type: 'table', table: '3', address: null,
+        items: [{ name: 'Margherita · Grande', detail: '', note: '', qty: 1, unit: 5790, refs: ['margherita'] },
+                { name: 'Coca-Cola 2 L', detail: '', note: '', qty: 1, unit: 1490, refs: ['coca2l'] }],
+        subtotal: 7280, fee: 0, total: 7280, payment: { method: 'tab' }, status: 'servido',
+        history: [{ s: 'recebido', at: t(26) }, { s: 'preparo', at: t(24) }, { s: 'servido', at: t(9) }] },
     ],
+    calls: [],
     cash: [
       { id: uid(), cat: 'Embalagens', desc: 'Caixas de pizza 35 cm (pacote)', amount: 4500, at: t(200) },
     ],
-    seq: { day: dayKey(), n: 2 },
+    seq: { day: dayKey(), n: 3 },
   };
 }
 
@@ -956,7 +1034,7 @@ function migrateCatalog(db) {
 function load() {
   try {
     const db = JSON.parse(localStorage.getItem(DB_KEY));
-    if (db && db.v === 1 && Array.isArray(db.products)) return migrateCatalog(db);
+    if (db && db.v === 1 && Array.isArray(db.products)) { if (!Array.isArray(db.calls)) db.calls = []; return migrateCatalog(db); }
   } catch (e) {}
   const db = seed();
   localStorage.setItem(DB_KEY, JSON.stringify(db));
@@ -1066,6 +1144,7 @@ function cartTotals(db, cart, type) {
 }
 function payText(o, forCustomer) {
   const p = o.payment;
+  if (p.method === 'tab') return 'Na conta da mesa';
   if (p.method === 'pix') return 'Pix';
   if (p.method === 'card') return `Cartão (${{ credito: 'crédito', debito: 'débito', vale: 'vale-refeição' }[p.cardType]})${p.machine ? (forCustomer ? ' — maquininha na entrega' : ' — levar maquininha') : ''}`;
   if (!p.changeFor) return 'Dinheiro — sem troco';
@@ -1083,15 +1162,16 @@ function orderText(db, o) {
   L.push('', `Subtotal: ${money(o.subtotal)}`);
   if (o.type === 'delivery') L.push(`Taxa de entrega: ${money(o.fee)}`);
   L.push(`*Total: ${money(o.total)}*`, '');
-  L.push(o.type === 'delivery' ? `Entrega: ${addrLine(o.address)}` : 'Retirada no balcão');
+  L.push(o.type === 'delivery' ? `Entrega: ${addrLine(o.address)}` : o.type === 'table' ? `Mesa ${o.table} — consumo no local` : 'Retirada no balcão');
   L.push(`Pagamento: ${payText(o)}`, `Nome: ${o.customer.name}`);
   return L.join('\n');
 }
 const STEPS = {
   delivery: [['recebido', 'Recebido'], ['preparo', 'Em preparo'], ['saiu', 'Saiu para entrega'], ['concluido', 'Entregue']],
   pickup: [['recebido', 'Recebido'], ['preparo', 'Em preparo'], ['pronto', 'Pronto para retirada'], ['concluido', 'Retirado']],
+  table: [['recebido', 'Recebido'], ['preparo', 'Em preparo'], ['servido', 'Servido na mesa'], ['concluido', 'Conta fechada']],
 };
-const STATUS_LABEL = { recebido: 'Recebido', preparo: 'Em preparo', saiu: 'Saiu para entrega', pronto: 'Pronto para retirada', concluido: 'Concluído', cancelado: 'Cancelado' };
+const STATUS_LABEL = { recebido: 'Recebido', preparo: 'Em preparo', saiu: 'Saiu para entrega', pronto: 'Pronto para retirada', servido: 'Servido na mesa', concluido: 'Concluído', cancelado: 'Cancelado' };
 
 /* ---------- media ---------- */
 // aceita ID do Unsplash ou caminho local (img/arquivo.webp)
@@ -1182,6 +1262,7 @@ function mountClient() {
       <button class="cartbtn" data-act="cart" aria-label="Abrir carrinho">${ICON.bag}<span class="count num" id="ccount">0</span></button>
     </nav>
   </div></header>
+  <div class="mesabar" id="mesabar" hidden></div>
   <main>
     <div id="v-menu">
       <div class="hero-band"><div class="wrap">
@@ -1271,6 +1352,18 @@ function refreshClient(external) {
   $('#ccount').classList.toggle('zero', !count);
   $('#btotal').textContent = count ? money(tot) : 'Carrinho';
   $('#wa').href = waLink(s.whatsapp, 'Olá! Vim pelo cardápio digital da Pizzaria Daniela.');
+
+  // modo mesa: faixa com a mesa, a conta parcial e "Chamar garçom"
+  const mesa = curMesa(), mb = $('#mesabar');
+  document.body.classList.toggle('at-table', !!mesa);
+  if (mb) {
+    mb.hidden = !mesa;
+    if (mesa) {
+      const tab = openTabs(db).find(x => x.table === mesa);
+      mb.innerHTML = `<div class="wrap"><div class="mb-t"><span class="mb-n">${ICON.table}Mesa ${esc(mesa)}</span><small>Consumo no local${tab ? ` · conta ${money(tab.total)}` : ' · pague no fim, na conta'}</small></div>
+        <div class="mb-a"><button class="btn sm primary" data-act="mesa-call" data-k="garcom">${ICON.bell}<span>Chamar garçom</span></button>${tab ? '<button class="btn sm inv" data-act="mesa-call" data-k="conta">Pedir a conta</button>' : ''}<button class="link mb-x" data-act="mesa-exit">Não estou na mesa</button></div></div>`;
+    }
+  }
 
   // views
   if (ui.view === 'menu') renderSections(db);
@@ -1575,7 +1668,7 @@ function paintDrawer(animate) {
   if (!layer || layer.kind !== 'drawer') return;
   const db = load(), cart = loadCart(), st = storeStatus(db.settings);
   if (!cart.length) ui.step = 1;
-  $('#drw-k').textContent = ui.step === 1 ? '01 — Carrinho' : '02 — Entrega e pagamento';
+  $('#drw-k').textContent = ui.step === 1 ? '01 — Carrinho' : curMesa() ? '02 — Mesa e nome' : '02 — Entrega e pagamento';
   requestAnimationFrame(() => { const p = $('#drw-p'); if (p) p.style.width = (ui.step === 1 ? 50 : 100) + '%'; });
   const b = $('#drw-b'), f = $('#drw-f');
   const top = b.scrollTop;
@@ -1604,8 +1697,21 @@ function paintDrawer(animate) {
   }
   // step 2
   const co = ui.co, s = db.settings, E = co.errors || {};
+  const mesa = curMesa();
+  if (mesa) co.type = 'table'; else if (co.type === 'table') co.type = 'delivery';
   const fld = (name, label, attrs = '', cls = '') => `<label class="field ${cls} ${E[name] ? 'err' : ''}" data-f="${name}"><span>${label}</span><input data-co="${name}" value="${esc(co[name])}" ${attrs}>${E[name] ? `<em class="msg">${E[name]}</em>` : ''}</label>`;
   const t = cartTotals(db, cart, co.type);
+  if (co.type === 'table') {
+    // pedido na mesa: sem endereço, sem taxa e sem pagamento agora (vai para a conta da mesa)
+    b.innerHTML = `<div class="co-sec">${grp('01', 'Onde você está', 'Consumo no local', `<div class="storebox mesabox"><span class="eyebrow">Seu pedido vai para a</span><p class="mb-big">Mesa ${esc(mesa)}</p><p class="muted" style="font-size:13px">Sem taxa. O garçom leva até você.</p></div>`)}</div>
+      <div class="co-sec">${grp('02', 'Seu nome', 'Para o garçom chamar', '')}
+      <div class="fgrid">${fld('name', 'Nome', 'autocomplete="name" placeholder="Como devemos te chamar?"', 'full')}${fld('phone', 'WhatsApp (opcional)', 'type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 98765-4321"', 'full')}</div></div>
+      <div class="co-sec">${grp('03', 'Pagamento', 'No fim, na conta', '')}<p class="muted" style="font-size:14px">Você paga tudo junto ao fechar a conta da mesa: Pix, cartão ou dinheiro.</p></div>
+      <div class="co-sec">${grp('04', 'Resumo', `${cart.reduce((n, i) => n + i.qty, 0)} itens`, '')}<div id="sum-box"></div></div>`;
+    b.scrollTop = top;
+    updateSummary();
+    return;
+  }
   let html = `<div class="co-sec">${grp('01', 'Como você quer receber?', 'Obrigatório', `
     <div class="seg"><button type="button" data-act="co-type" data-v="delivery" aria-pressed="${co.type === 'delivery'}">Entrega<small>+ ${money(s.fee)} · ${s.etaDelivery}</small></button>
     <button type="button" data-act="co-type" data-v="pickup" aria-pressed="${co.type === 'pickup'}">Retirada<small>Grátis · ${s.etaPickup}</small></button></div>`)}`;
@@ -1654,7 +1760,7 @@ function updateSummary() {
   const t = cartTotals(db, cart, co.type);
   const sb = $('#sum-box');
   if (sb) sb.innerHTML = `<div class="row"><span class="muted">Subtotal</span><span>${money(t.subtotal)}</span></div>
-    <div class="row"><span class="muted">${co.type === 'delivery' ? 'Taxa de entrega' : 'Retirada'}</span><span>${co.type === 'delivery' ? money(t.fee) : 'Grátis'}</span></div>
+    <div class="row"><span class="muted">${co.type === 'delivery' ? 'Taxa de entrega' : co.type === 'table' ? 'Consumo no local' : 'Retirada'}</span><span>${co.type === 'delivery' ? money(t.fee) : co.type === 'table' ? 'Sem taxa' : 'Grátis'}</span></div>
     <div class="row total"><span>Total</span><span>${money(t.total)}</span></div>`;
   const out = $('#change-out');
   if (out) {
@@ -1668,7 +1774,7 @@ function updateSummary() {
   $('#drw-f').innerHTML = `${st.open ? '' : `<div class="notice" style="margin-bottom:12px">${ICON.lock}<span>A pizzaria fechou agora. Não é possível finalizar.</span></div>`}
     ${bad ? `<div class="notice" style="margin-bottom:12px"><span>Um item acabou de esgotar. Volte ao carrinho para ajustar.</span></div>` : ''}
     <div class="btnrow" style="margin-top:0"><button class="btn" data-act="c-back">Voltar</button>
-    <button class="btn primary" data-act="submit" ${!st.open || bad ? 'disabled' : ''}>${!st.open ? ICON.lock + '<span>Fechado</span>' : `Finalizar pedido · ${money(t.total)}`}</button></div>`;
+    <button class="btn primary" data-act="submit" ${!st.open || bad ? 'disabled' : ''}>${!st.open ? ICON.lock + '<span>Fechado</span>' : co.type === 'table' ? `Enviar para a cozinha · ${money(t.total)}` : `Finalizar pedido · ${money(t.total)}`}</button></div>`;
 }
 document.addEventListener('input', e => {
   const k = e.target.dataset && e.target.dataset.co; if (!k || !ui.co) return;
@@ -1681,13 +1787,13 @@ function validateCheckout(db, cart) {
   const co = ui.co, E = {};
   if (co.name.trim().length < 2) E.name = 'Informe seu nome.';
   const ph = digits(co.phone);
-  if (ph.length < 10 || ph.length > 11) E.phone = 'WhatsApp com DDD, ex.: (11) 98765-4321.';
+  if ((co.type !== 'table' || ph) && (ph.length < 10 || ph.length > 11)) E.phone = 'WhatsApp com DDD, ex.: (11) 98765-4321.';
   if (co.type === 'delivery') {
     if (!co.street.trim()) E.street = 'Informe a rua.';
     if (!co.number.trim()) E.number = 'Informe o número.';
     if (!co.district.trim()) E.district = 'Informe o bairro.';
   }
-  if (co.pay === 'cash' && co.cashMode === 'change') {
+  if (co.type !== 'table' && co.pay === 'cash' && co.cashMode === 'change') {
     const t = cartTotals(db, cart, co.type), cf = parseBRL(co.changeFor);
     if (!cf) E.changeFor = 'Informe o valor para o troco.';
     else if (cf < t.total) E.changeFor = `Precisa ser maior ou igual a ${money(t.total)}.`;
@@ -1715,7 +1821,8 @@ function submitOrder() {
     d.seq.n += 1;
     const now = Date.now();
     let payment;
-    if (co.pay === 'pix') payment = { method: 'pix' };
+    if (co.type === 'table') payment = { method: 'tab' };
+    else if (co.pay === 'pix') payment = { method: 'pix' };
     else if (co.pay === 'card') payment = { method: 'card', cardType: co.cardType, machine: co.type === 'delivery' && co.machine };
     else {
       const cf = co.cashMode === 'change' ? parseBRL(co.changeFor) : 0;
@@ -1728,11 +1835,13 @@ function submitOrder() {
       items: cart.map(i => ({ name: itemTitle(d, i), detail: itemDetail(d, i), note: i.note || '', qty: i.qty, unit: unitPrice(d, i), refs: itemRefs(i) })),
       subtotal: t.subtotal, fee: t.fee, total: t.total, payment, status: 'recebido', history: [{ s: 'recebido', at: now }],
     };
+    if (co.type === 'table') o.table = curMesa();
     d.orders.push(o);
     return o;
   });
+  addMine(order.id);
   const prev = loadCustomer();
-  saveCustomer({ name: co.name.trim(), phone, address: co.type === 'delivery' ? { street: co.street, number: co.number, district: co.district, complement: co.complement, ref: co.ref } : prev.address });
+  saveCustomer({ name: co.name.trim(), phone: phone || prev.phone || '', address: co.type === 'delivery' ? { street: co.street, number: co.number, district: co.district, complement: co.complement, ref: co.ref } : prev.address });
   sessionStorage.setItem(JUST_KEY, order.id);
   localStorage.setItem(CART_KEY, '[]'); broadcast();
   co.errors = {}; co.changeFor = ''; co.cashMode = 'none';
@@ -1755,12 +1864,12 @@ function timelineHTML(o) {
 }
 function orderCardHTML(db, o, active) {
   const s = db.settings;
-  const typeTag = o.type === 'delivery' ? `<span class="tag solid">Entrega · ${esc(o.address.district)}</span>` : `<span class="tag">Retirada no balcão</span>`;
+  const typeTag = o.type === 'delivery' ? `<span class="tag solid">Entrega · ${esc(o.address.district)}</span>` : o.type === 'table' ? `<span class="tag solid">Mesa ${esc(o.table)}</span>` : `<span class="tag">Retirada no balcão</span>`;
   const items = `<ul class="ord-items">${o.items.map(it => `<li><span>${it.qty}× ${esc(it.name)}${it.detail ? `<small>${esc(it.detail)}</small>` : ''}${it.note ? `<small>Obs.: ${esc(it.note)}</small>` : ''}</span><span class="num">${money(it.unit * it.qty)}</span></li>`).join('')}</ul>`;
   const foot = `<footer class="ord-f"><div class="tot">Total <b>${money(o.total)}</b><br>${esc(payText(o, true))}</div>
-    <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn wa sm" href="${waLink(s.whatsapp, orderText(db, o))}" target="_blank" rel="noopener">${ICON.wa}<span>Enviar resumo no WhatsApp</span></a></div></footer>`;
+    <div style="display:flex;gap:8px;flex-wrap:wrap">${o.type === 'table' ? '' : `<a class="btn wa sm" href="${waLink(s.whatsapp, orderText(db, o))}" target="_blank" rel="noopener">${ICON.wa}<span>Enviar resumo no WhatsApp</span></a>`}</div></footer>`;
   if (active) {
-    const eta = o.status === 'cancelado' ? '' : `<div class="ord-eta">${o.status === 'saiu' ? 'A caminho! Chega em poucos minutos.' : o.status === 'pronto' ? 'Pode vir buscar. Seu pedido está pronto.' : `Previsão: ${o.type === 'delivery' ? s.etaDelivery : s.etaPickup} após a confirmação.`}</div>`;
+    const eta = o.status === 'cancelado' ? '' : `<div class="ord-eta">${o.status === 'saiu' ? 'A caminho! Chega em poucos minutos.' : o.status === 'pronto' ? 'Pode vir buscar. Seu pedido está pronto.' : o.status === 'servido' ? 'Bom apetite! Quando quiser, peça a conta.' : o.type === 'table' ? `Preparo: ${s.etaPickup}. O garçom leva até a mesa.` : `Previsão: ${o.type === 'delivery' ? s.etaDelivery : s.etaPickup} após a confirmação.`}</div>`;
     return `<article class="ord is-live" id="o-${o.id}"><header class="ord-h"><div><p class="eyebrow">Pedido</p><b class="ord-n">#${o.num}</b></div>
       <div class="ord-meta"><span class="num">${ddmm(o.createdAt)} · ${hhmm(o.createdAt)}</span>${typeTag}</div></header>
       ${timelineHTML(o)}${eta}${items}${foot}</article>`;
@@ -1772,15 +1881,16 @@ function orderCardHTML(db, o, active) {
 function renderOrders(db, external) {
   const box = $('#v-orders');
   const c = loadCustomer();
-  const phone = c.phone;
-  if (!phone) {
+  const phone = c.phone, mine = loadMine();
+  if (!phone && !mine.length) {
     box.innerHTML = `<div class="page-h"><div><p class="eyebrow">Acompanhe em tempo real</p><h1>Meus pedidos</h1></div></div>
       <form class="lookup" data-form="lookup"><p>Digite o WhatsApp usado no pedido. Sem senha: o número fica salvo neste aparelho.</p>
       <label class="field"><span>WhatsApp</span><input name="phone" type="tel" inputmode="tel" placeholder="(11) 98765-4321" data-mask="phone" required data-autofocus></label>
       <button class="btn dark block" type="submit">Ver meus pedidos ${ICON.arrow}</button></form>`;
     return;
   }
-  const list = db.orders.filter(o => digits(o.customer.phone) === phone).sort((a, b) => b.createdAt - a.createdAt);
+  const list = db.orders.filter(o => (phone && digits(o.customer.phone) === phone) || mine.includes(o.id)).sort((a, b) => b.createdAt - a.createdAt);
+  const mesa = curMesa(), tabNow = mesa ? openTabs(db).find(x => x.table === mesa) : null;
   const active = list.filter(o => o.status !== 'concluido' && o.status !== 'cancelado' || (Date.now() - o.createdAt < 3 * 3600000 && o.status !== 'cancelado' && o.history.some(h => h.s === 'concluido' && Date.now() - h.at < 20 * 60000)));
   const past = list.filter(o => !active.includes(o));
   const just = sessionStorage.getItem(JUST_KEY);
@@ -1794,10 +1904,11 @@ function renderOrders(db, external) {
   });
 
   box.innerHTML = `<div class="page-h"><div><p class="eyebrow">Acompanhe em tempo real</p><h1>Meus pedidos</h1></div>
-    <p class="muted" style="font-size:14px">${esc(c.name ? c.name.split(' ')[0] + ' · ' : '')}${hidePhone(phone)} · <button class="link" data-act="logout">Trocar número</button></p></div>
-    ${jo ? `<div class="just"><div><b>Pedido #${jo.num} enviado.</b><p>A pizzaria já recebeu. Acompanhe o status abaixo.</p></div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn wa sm" href="${waLink(db.settings.whatsapp, orderText(db, jo))}" target="_blank" rel="noopener">${ICON.wa}<span>Enviar resumo no WhatsApp</span></a><button class="btn sm inv" style="border-color:rgba(243,238,228,.5);color:var(--paper)" data-act="dismiss-just">Ok</button></div></div>` : ''}
-    ${!list.length ? `<div class="empty" style="margin-top:22px"><h3>Nenhum pedido para este número.</h3><p>Os pedidos feitos com ${hidePhone(phone)} aparecem aqui.</p><a class="btn dark" href="#/" style="margin-top:16px">Ver cardápio</a></div>` : ''}
+    <p class="muted" style="font-size:14px">${esc(c.name ? c.name.split(' ')[0] + ' · ' : '')}${phone ? `${hidePhone(phone)} · <button class="link" data-act="logout">Trocar número</button>` : 'Pedidos feitos neste aparelho'}</p></div>
+    ${tabNow ? `<div class="tabsum"><div><p class="eyebrow">Conta da Mesa ${esc(mesa)}</p><b class="price">${money(tabNow.total)}</b><small>${tabNow.orders.length} ${tabNow.orders.length === 1 ? 'pedido' : 'pedidos'} · você paga no fim</small></div><button class="btn sm primary" data-act="mesa-call" data-k="conta">Pedir a conta</button></div>` : ''}
+    ${jo ? `<div class="just"><div><b>Pedido #${jo.num} enviado.</b><p>${jo.type === 'table' ? `A cozinha já recebeu. O garçom leva até a Mesa ${esc(jo.table)}.` : 'A pizzaria já recebeu. Acompanhe o status abaixo.'}</p></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">${jo.type === 'table' ? '' : `<a class="btn wa sm" href="${waLink(db.settings.whatsapp, orderText(db, jo))}" target="_blank" rel="noopener">${ICON.wa}<span>Enviar resumo no WhatsApp</span></a>`}<button class="btn sm inv" style="border-color:rgba(243,238,228,.5);color:var(--paper)" data-act="dismiss-just">Ok</button></div></div>` : ''}
+    ${!list.length ? `<div class="empty" style="margin-top:22px"><h3>${phone ? 'Nenhum pedido para este número.' : 'Nenhum pedido neste aparelho.'}</h3><p>${phone ? `Os pedidos feitos com ${hidePhone(phone)} aparecem aqui.` : 'Os pedidos que você fizer aqui aparecem nesta página.'}</p><a class="btn dark" href="#/" style="margin-top:16px">Ver cardápio</a></div>` : ''}
     ${active.length ? `<div class="ords">${active.map(o => orderCardHTML(db, o, true)).join('')}</div>` : ''}
     ${past.length ? `<h2 class="eyebrow" style="margin:34px 0 0">Anteriores</h2><div class="ords" style="margin-top:12px">${past.map(o => orderCardHTML(db, o, false)).join('')}</div>` : ''}`;
 
@@ -1851,9 +1962,10 @@ function mountAdmin() {
     <main class="adm-main" id="adm-main"></main>
   </div>`;
   adm.known = new Set(load().orders.map(o => o.id));
+  adm.knownCalls = new Set((load().calls || []).map(c => c.id));
 }
 function showAdminTab(t) {
-  adm.tab = ['pedidos', 'cardapio', 'caixa', 'loja'].includes(t) ? t : 'pedidos';
+  adm.tab = ['pedidos', 'mesas', 'cardapio', 'caixa', 'loja'].includes(t) ? t : 'pedidos';
   scrollTo({ top: 0 });
   refreshAdmin(false, true);
 }
@@ -1868,6 +1980,11 @@ function refreshAdmin(external, force) {
     ding();
     toast(newOnes.length > 1 ? `${newOnes.length} novos pedidos` : `Novo pedido #${newOnes[0].num} — ${esc(newOnes[0].customer.name)}`);
   }
+  // chamados das mesas (garçom / conta)
+  const freshCalls = (db.calls || []).filter(c => !adm.knownCalls.has(c.id));
+  freshCalls.forEach(c => adm.knownCalls.add(c.id));
+  const newCalls = freshCalls.filter(c => !c.done && Date.now() - c.at < 120000);
+  if (newCalls.length) { ding(); newCalls.forEach(c => toast(`Mesa ${esc(c.table)} ${c.kind === 'conta' ? 'pediu a conta' : 'chamou o garçom'}`)); }
   const nNew = db.orders.filter(o => o.status === 'recebido').length;
   document.title = (nNew ? `(${nNew}) ` : '') + 'Painel — Pizzaria Daniela';
 
@@ -1877,8 +1994,8 @@ function refreshAdmin(external, force) {
   snd.textContent = adm.soundOn ? '● Som ativo' : 'Ativar som';
   snd.classList.toggle('live', adm.soundOn);
   const today = dayKey();
-  const nToday = db.orders.filter(o => dayKey(new Date(o.createdAt)) === today && !['concluido', 'cancelado'].includes(o.status)).length;
-  $('#adm-nav').innerHTML = [['pedidos', 'Pedidos', nToday], ['cardapio', 'Cardápio', 0], ['caixa', 'Caixa do dia', 0], ['loja', 'Loja e demo', 0]]
+  const nToday = db.orders.filter(o => dayKey(new Date(o.createdAt)) === today && !['concluido', 'cancelado', 'servido'].includes(o.status)).length;
+  $('#adm-nav').innerHTML = [['pedidos', 'Pedidos', nToday], ['mesas', 'Mesas', openTabs(db).length], ['cardapio', 'Cardápio', 0], ['caixa', 'Caixa do dia', 0], ['loja', 'Loja e demo', 0]]
     .map(([id, l, n]) => `<a href="#admin/${id}" ${adm.tab === id ? 'aria-current="page"' : ''}>${l}${n ? `<span class="n">${n}</span>` : ''}</a>`).join('');
 
   const main = $('#adm-main');
@@ -1886,6 +2003,7 @@ function refreshAdmin(external, force) {
   if (!force && ae && main.contains(ae) && /INPUT|SELECT|TEXTAREA/.test(ae.tagName)) { adm.pending = true; return; }
   adm.pending = false;
   if (adm.tab === 'pedidos') main.innerHTML = adminOrders(db);
+  else if (adm.tab === 'mesas') main.innerHTML = adminTables(db);
   else if (adm.tab === 'cardapio') main.innerHTML = adminMenu(db);
   else if (adm.tab === 'caixa') main.innerHTML = adminCash(db);
   else main.innerHTML = adminStore(db);
@@ -1894,6 +2012,7 @@ document.addEventListener('focusout', () => { if (mode === 'admin' && adm.pendin
 
 function payTags(o) {
   const p = o.payment, T = [];
+  if (p.method === 'tab') T.push('<span class="tag">Pagar na conta da mesa</span>');
   if (p.method === 'pix') T.push('<span class="tag">Pix</span>');
   if (p.method === 'card') {
     T.push(`<span class="tag">Cartão · ${{ credito: 'Crédito', debito: 'Débito', vale: 'Vale-refeição' }[p.cardType]}</span>`);
@@ -1906,6 +2025,7 @@ function payTags(o) {
   return T.join('');
 }
 function nextStatus(o) {
+  if (o.type === 'table') return o.status === 'recebido' ? ['preparo', 'Aceitar e iniciar preparo'] : o.status === 'preparo' ? ['servido', 'Servido na mesa'] : null;
   if (o.status === 'recebido') return ['preparo', 'Aceitar e iniciar preparo'];
   if (o.status === 'preparo') return o.type === 'delivery' ? ['saiu', 'Saiu para entrega'] : ['pronto', 'Pronto para retirada'];
   if (o.status === 'saiu' || o.status === 'pronto') return ['concluido', o.type === 'delivery' ? 'Concluir · entregue' : 'Concluir · retirado'];
@@ -1915,8 +2035,8 @@ function ticketHTML(o) {
   const nx = nextStatus(o);
   const a = o.address;
   return `<article class="tk st-${o.status}${adm.flash.has(o.id) ? ' new' : ''}">
-    <header class="tk-h"><b class="tk-n">#${o.num}</b><span class="tk-t num">${hhmm(o.createdAt)} · ${ago(o.createdAt)}</span><span class="tag ${o.type === 'delivery' ? 'solid' : ''}">${o.type === 'delivery' ? 'Entrega' : 'Retirada'}</span></header>
-    <div class="tk-c"><b>${esc(o.customer.name)}</b> · <a href="https://wa.me/${waNum(o.customer.phone)}" target="_blank" rel="noopener">${fmtPhone(o.customer.phone)}</a>
+    <header class="tk-h"><b class="tk-n">#${o.num}</b><span class="tk-t num">${hhmm(o.createdAt)} · ${ago(o.createdAt)}</span>${o.type === 'table' ? `<span class="tag solid red tk-mesa">Mesa ${esc(o.table)}</span>` : `<span class="tag ${o.type === 'delivery' ? 'solid' : ''}">${o.type === 'delivery' ? 'Entrega' : 'Retirada'}</span>`}</header>
+    <div class="tk-c"><b>${esc(o.customer.name)}</b>${o.customer.phone ? ` · <a href="https://wa.me/${waNum(o.customer.phone)}" target="_blank" rel="noopener">${fmtPhone(o.customer.phone)}</a>` : ''}
       ${a ? `<span class="addr">${esc(a.street)}, ${esc(a.number)}${a.complement ? ' — ' + esc(a.complement) : ''} · <b>${esc(a.district)}</b>${a.ref ? `<br><span class="muted">Ref.: ${esc(a.ref)}</span>` : ''}</span>` : ''}</div>
     <ul class="tk-items">${o.items.map(it => `<li><b>${it.qty}×</b> ${esc(it.name)}${it.detail ? `<small>${esc(it.detail)}</small>` : ''}${it.note ? `<span class="obs">Obs.: ${esc(it.note)}</span>` : ''}</li>`).join('')}</ul>
     <div class="tk-pay">${payTags(o)}</div>
@@ -1930,12 +2050,12 @@ function adminOrders(db) {
   const by = st => todays.filter(o => st.includes(o.status)).sort((a, b) => a.createdAt - b.createdAt);
   const cols = [['recebido', 'Novos', by(['recebido'])], ['preparo', 'Em preparo', by(['preparo'])], ['out', 'Saiu / Pronto', by(['saiu', 'pronto'])]];
   const done = todays.filter(o => ['concluido', 'cancelado'].includes(o.status)).sort((a, b) => b.createdAt - a.createdAt);
-  return `${adm.soundOn ? '' : `<div class="adm-sound"><span>O navegador só toca alertas depois de um clique. Ative o som ao abrir o turno. O alerta repete enquanto houver pedido novo sem aceite.</span><button class="btn sm primary" data-act="sound">Ativar som</button></div>`}
+  return `${callsHTML(db)}${adm.soundOn ? '' : `<div class="adm-sound"><span>O navegador só toca alertas depois de um clique. Ative o som ao abrir o turno. O alerta repete enquanto houver pedido novo sem aceite.</span><button class="btn sm primary" data-act="sound">Ativar som</button></div>`}
     <div class="board">${cols.map(([k, l, list]) => `<section class="col ${k}${list.length ? ' has' : ''}"><header class="col-h"><b>${l}</b><span class="cnt">${list.length}</span></header>
       ${list.length ? `<div class="col-list">${list.map(ticketHTML).join('')}</div>` : `<p class="col-e">${k === 'recebido' ? 'Nenhum pedido novo. Faça um pedido no cardápio em outra aba.' : 'Vazio.'}</p>`}</section>`).join('')}</div>
     <section class="panel" style="margin-top:18px"><div class="panel-h"><h3>Finalizados hoje</h3><small>${done.length} pedidos</small></div>
       ${done.length ? `<div style="overflow-x:auto"><table class="tbl"><thead><tr><th>#</th><th>Hora</th><th>Cliente</th><th>Tipo</th><th>Pagamento</th><th>Status</th><th class="r">Total</th><th></th></tr></thead><tbody>
-      ${done.map(o => `<tr><td class="num"><b>#${o.num}</b></td><td class="num">${hhmm(o.createdAt)}</td><td>${esc(o.customer.name)}</td><td>${o.type === 'delivery' ? 'Entrega' : 'Retirada'}</td><td>${esc(payText(o))}</td><td><span class="tag ${o.status === 'cancelado' ? 'red' : 'ghost'}">${STATUS_LABEL[o.status]}</span></td><td class="r num">${money(o.total)}</td><td class="r"><button class="btn sm" data-act="print" data-id="${o.id}">Comanda</button></td></tr>`).join('')}
+      ${done.map(o => `<tr><td class="num"><b>#${o.num}</b></td><td class="num">${hhmm(o.createdAt)}</td><td>${esc(o.customer.name)}</td><td>${o.type === 'delivery' ? 'Entrega' : o.type === 'table' ? `Mesa ${esc(o.table)}` : 'Retirada'}</td><td>${esc(payText(o))}</td><td><span class="tag ${o.status === 'cancelado' ? 'red' : 'ghost'}">${STATUS_LABEL[o.status]}</span></td><td class="r num">${money(o.total)}</td><td class="r"><button class="btn sm" data-act="print" data-id="${o.id}">Comanda</button></td></tr>`).join('')}
       </tbody></table></div>` : '<p class="col-e">Nenhum pedido finalizado ainda.</p>'}</section>`;
 }
 function adminMenu(db) {
@@ -2214,6 +2334,130 @@ document.addEventListener('change', e => {
   else if (e.target.name === 'kind' || e.target.name === 'cat') pfSync(f, e.target.name);
 });
 
+/* ---------- mesas: conta por mesa, chamar garçom, fechar conta, QR codes ---------- */
+const openTabs = db => {
+  const m = {};
+  db.orders.forEach(o => { if (o.type === 'table' && !['concluido', 'cancelado'].includes(o.status)) (m[o.table] = m[o.table] || []).push(o); });
+  return Object.keys(m).sort((a, b) => a - b).map(t => ({ table: t, orders: m[t].sort((a, b) => a.createdAt - b.createdAt), total: m[t].reduce((s, o) => s + o.total, 0) }));
+};
+const pendingCalls = db => (db.calls || []).filter(c => !c.done).sort((a, b) => a.at - b.at);
+function callsHTML(db) {
+  const calls = pendingCalls(db);
+  if (!calls.length) return '';
+  return `<div class="calls">${calls.map(c => `<div class="call ${c.kind}"><span class="call-ic">${c.kind === 'conta' ? ICON.receipt : ICON.bell}</span>
+    <div><b>Mesa ${esc(c.table)} ${c.kind === 'conta' ? 'pediu a conta' : 'chamou o garçom'}</b><small>${ago(c.at)}</small></div>
+    <button class="btn sm dark" data-act="call-done" data-id="${c.id}">Atendido</button></div>`).join('')}</div>`;
+}
+const siteBase = () => location.origin + location.pathname;
+const qrURL = n => `${siteBase()}?mesa=${n}`;
+// demo: imagem do QR gerada pelo serviço gratuito QR Server (só recebe o link público da mesa)
+const qrImg = (data, size = 220) => `https://api.qrserver.com/v1/create-qr-code/?size=${size}x${size}&margin=8&data=${encodeURIComponent(data)}`;
+function qrCardHTML(n) {
+  const u = qrURL(n);
+  return `<figure class="qr"><img src="${qrImg(u)}" alt="QR code da mesa ${n}" loading="lazy"><figcaption><b>Mesa ${n}</b><small>${esc(u.replace(/^https?:\/\//, ''))}</small></figcaption></figure>`;
+}
+function adminTables(db) {
+  const tabs = openTabs(db), calling = new Set(pendingCalls(db).map(c => c.table));
+  const nextFree = (() => { let n = 1; const used = new Set(tabs.map(t => +t.table)); while (used.has(n)) n++; return n; })();
+  const qn = adm.qrN || 8;
+  return `${callsHTML(db)}
+  <div class="tabs-h"><div><h2 class="adm-h2">Mesas abertas</h2><p class="muted">Cada mesa soma os pedidos até você fechar a conta. Ao fechar, o valor entra no caixa do dia.</p></div>
+    <a class="btn sm" href="${siteBase()}?mesa=${nextFree}#/" target="_blank" rel="noopener">Simular cliente na Mesa ${nextFree} ↗</a></div>
+  ${tabs.length ? `<div class="tgrid">${tabs.map(tb => {
+    const pend = tb.orders.filter(o => o.status !== 'servido').length;
+    return `<article class="tcard${calling.has(tb.table) ? ' calling' : ''}">
+      <header class="tc-h"><b class="tc-n">Mesa ${esc(tb.table)}</b><span class="muted num">aberta ${hhmm(tb.orders[0].createdAt)} · ${ago(tb.orders[0].createdAt)}</span></header>
+      <ul class="tc-ords">${tb.orders.map(o => `<li><div class="tc-oh"><b>#${o.num}</b><span class="tc-nm">${esc(o.customer.name)}</span><span class="tag ${o.status === 'servido' ? 'ghost' : o.status === 'recebido' ? 'red' : ''}">${STATUS_LABEL[o.status]}</span><span class="num tc-v">${money(o.total)}</span></div>
+        <ul>${o.items.map(it => `<li>${it.qty}× ${esc(it.name)}${it.detail ? ` <small>${esc(it.detail)}</small>` : ''}</li>`).join('')}</ul></li>`).join('')}</ul>
+      ${pend ? `<p class="tc-warn">${pend} ${pend === 1 ? 'pedido ainda não foi servido' : 'pedidos ainda não foram servidos'}</p>` : ''}
+      <footer class="tc-f"><div><small class="muted">Total da mesa</small><span class="price">${money(tb.total)}</span></div>
+        <div class="tc-acts"><button class="btn sm" data-act="print-bill" data-t="${esc(tb.table)}">Imprimir conta</button><button class="btn sm primary" data-act="close-tab" data-t="${esc(tb.table)}">Fechar conta</button></div></footer>
+    </article>`; }).join('')}</div>` : `<div class="tc-empty"><h3>Nenhuma mesa aberta.</h3><p class="muted">Quando um cliente pedir pelo QR code da mesa, a conta aparece aqui.</p></div>`}
+  <section class="panel qr-panel"><div class="panel-h"><div><h3>QR codes das mesas</h3><small>Imprima e cole em cada mesa. O cliente lê com a câmera e pede direto.</small></div>
+    <div class="qr-ctl"><label class="field"><span>Mesas</span><input id="qr-n" type="number" min="1" max="60" value="${qn}" inputmode="numeric"></label><button class="btn sm dark" data-act="qr-print">Imprimir QR codes</button></div></div>
+    <div class="qr-grid">${Array.from({ length: Math.min(12, qn) }, (_, i) => qrCardHTML(i + 1)).join('')}</div>
+    <p class="pad muted" style="font-size:12.5px;border-top:1px solid var(--line)">Prévia das primeiras mesas. Na demo, a imagem do QR é gerada pelo serviço gratuito QR Server; na versão final ela é gerada dentro do sistema.</p></section>`;
+}
+document.addEventListener('change', e => {
+  if (e.target.id !== 'qr-n') return;
+  adm.qrN = Math.max(1, Math.min(60, parseInt(e.target.value, 10) || 8));
+  refreshAdmin(false, true);
+});
+function closeTabDialog(table) {
+  const tb = openTabs(load()).find(x => x.table === table);
+  if (!tb) return;
+  let pm = 'pix';
+  const pend = tb.orders.filter(o => o.status !== 'servido').length;
+  const el = openLayer('dialog', 'dialog', `<h3>Fechar conta · Mesa ${esc(table)}</h3>
+    <p>${tb.orders.length} ${tb.orders.length === 1 ? 'pedido' : 'pedidos'} · total <b class="num" style="color:var(--ink)">${money(tb.total)}</b></p>
+    ${pend ? `<p class="tc-warn" style="margin:12px 0 0">${pend} ainda não ${pend === 1 ? 'foi servido' : 'foram servidos'}. Ao fechar, a mesa sai da lista.</p>` : ''}
+    <span class="eyebrow" style="display:block;margin-top:16px">Como a mesa pagou?</span>
+    <div class="seg" style="margin-top:8px">${[['pix', 'Pix'], ['card', 'Cartão'], ['cash', 'Dinheiro']].map(([v, l]) => `<button type="button" data-pm="${v}" aria-pressed="${v === pm}">${l}</button>`).join('')}</div>
+    <div class="btnrow"><button class="btn" data-dlg="0">Voltar</button><button class="btn primary" data-dlg="1" data-autofocus>Fechar conta</button></div>`);
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-pm]');
+    if (b) { pm = b.dataset.pm; $$('[data-pm]', el).forEach(x => x.setAttribute('aria-pressed', String(x === b))); return; }
+    const d = e.target.closest('[data-dlg]');
+    if (!d) return;
+    closeLayer();
+    if (d.dataset.dlg !== '1') return;
+    const now = Date.now();
+    // cada pedido da mesa vira "concluído" com a forma de pagamento: o caixa do dia soma sozinho
+    const total = commit(db => {
+      let sum = 0;
+      db.orders.forEach(o => {
+        if (o.type !== 'table' || o.table !== table || ['concluido', 'cancelado'].includes(o.status)) return;
+        o.status = 'concluido';
+        o.history.push({ s: 'concluido', at: now });
+        o.payment = pm === 'card' ? { method: 'card', cardType: 'credito' } : { method: pm };
+        sum += o.total;
+      });
+      (db.calls || []).forEach(c => { if (c.table === table && !c.done) c.done = true; });
+      return sum;
+    });
+    toast(`Mesa ${esc(table)} fechada · ${money(total)} no caixa (${{ pix: 'Pix', card: 'Cartão', cash: 'Dinheiro' }[pm]}).`);
+  });
+}
+function printBill(table) {
+  const db = load(), tb = openTabs(db).find(x => x.table === table);
+  if (!tb) return;
+  const now = Date.now();
+  $('#print-root').innerHTML = `
+    <div class="pr-c pr-b">${esc(db.settings.name.toUpperCase())}</div>
+    <div class="pr-c">${esc(db.settings.address)}</div>
+    <div class="pr-hr"></div>
+    <div class="pr-row"><span class="pr-big">CONTA · MESA ${esc(table)}</span></div>
+    <div>${ddmm(now)} ${hhmm(now)} · ${tb.orders.length} pedido(s)</div>
+    <div class="pr-hr"></div>
+    ${tb.orders.map(o => o.items.map(it => `<div class="pr-it"><div class="pr-row"><span>${it.qty}x ${esc(it.name)}</span><span>${money(it.unit * it.qty)}</span></div>${it.detail ? `<div class="pr-sub">${esc(it.detail)}</div>` : ''}</div>`).join('')).join('')}
+    <div class="pr-hr"></div>
+    <div class="pr-row pr-big"><span>TOTAL</span><span>${money(tb.total)}</span></div>
+    <div class="pr-hr"></div>
+    <div class="pr-c">Pix: ${esc(db.settings.pix)}</div>
+    <div class="pr-c">Obrigado pela visita!</div>`;
+  window.print();
+}
+function printQRs() {
+  const inp = $('#qr-n');
+  const n = Math.max(1, Math.min(60, parseInt(inp && inp.value, 10) || adm.qrN || 8));
+  adm.qrN = n;
+  const name = esc(load().settings.name);
+  const w = window.open('', '_blank');
+  if (!w) { toast('Permita pop-ups para imprimir os QR codes.'); return; }
+  w.document.write(`<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>QR codes das mesas — ${name}</title><style>
+    body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#1B1916}
+    .g{display:grid;grid-template-columns:repeat(2,1fr);gap:10mm;padding:10mm}
+    .c{border:1.5px dashed #999;border-radius:4mm;padding:8mm 6mm;text-align:center;break-inside:avoid}
+    .c img{width:55mm;height:55mm}
+    .m{font:600 26pt/1 Georgia,serif;margin-top:4mm}
+    .t{font-size:11pt;margin-top:3mm;line-height:1.4}
+    .u{font-size:8pt;color:#666;margin-top:2mm;word-break:break-all}
+    @page{size:A4;margin:0}
+  </style></head><body><div class="g">${Array.from({ length: n }, (_, i) => { const u = qrURL(i + 1); return `<div class="c"><img src="${qrImg(u, 400)}" alt=""><div class="m">Mesa ${i + 1}</div><div class="t">Aponte a câmera e faça seu pedido<br><b>${name}</b></div><div class="u">${esc(u)}</div></div>`; }).join('')}</div>
+  <script>Promise.all([...document.images].map(function (i) { return i.complete ? 1 : new Promise(function (r) { i.onload = i.onerror = r; }); })).then(function () { setTimeout(function () { print(); }, 200); });<\/script></body></html>`);
+  w.document.close();
+}
+
 /* som (Web Audio, sem arquivo) */
 function unlockSound() {
   try {
@@ -2238,7 +2482,7 @@ function ding(force) {
     o.start(t + d); o.stop(t + d + 0.55);
   });
 }
-setInterval(() => { if (mode === 'admin' && adm.soundOn && load().orders.some(o => o.status === 'recebido')) ding(); }, 20000);
+setInterval(() => { if (mode !== 'admin' || !adm.soundOn) return; const d = load(); if (d.orders.some(o => o.status === 'recebido') || (d.calls || []).some(c => !c.done)) ding(); }, 20000);
 document.addEventListener('visibilitychange', () => { if (mode === 'admin' && adm.soundOn && document.visibilityState === 'visible' && 'wakeLock' in navigator) navigator.wakeLock.request('screen').then(w => adm.wake = w).catch(() => {}); });
 
 /* comanda 80mm */
@@ -2246,7 +2490,8 @@ function printOrder(id) {
   const db = load(), o = db.orders.find(x => x.id === id); if (!o) return;
   const a = o.address, p = o.payment;
   let pay = '';
-  if (p.method === 'pix') pay = 'PIX';
+  if (p.method === 'tab') pay = 'NA CONTA DA MESA';
+  else if (p.method === 'pix') pay = 'PIX';
   else if (p.method === 'card') pay = `CARTÃO ${({ credito: 'CRÉDITO', debito: 'DÉBITO', vale: 'VALE-REFEIÇÃO' })[p.cardType]}`;
   else pay = 'DINHEIRO';
   $('#print-root').innerHTML = `
@@ -2254,8 +2499,8 @@ function printOrder(id) {
     <div class="pr-c">${esc(db.settings.address)}</div>
     <div class="pr-hr"></div>
     <div class="pr-row"><span class="pr-big">#${o.num}</span><span>${ddmm(o.createdAt)} ${hhmm(o.createdAt)}</span></div>
-    <div class="pr-box">${o.type === 'delivery' ? 'ENTREGA' : 'RETIRADA NO BALCÃO'}</div>
-    <div>Cliente: ${esc(o.customer.name)}</div><div>WhatsApp: ${fmtPhone(o.customer.phone)}</div>
+    <div class="pr-box">${o.type === 'delivery' ? 'ENTREGA' : o.type === 'table' ? `MESA ${esc(o.table)} · CONSUMO NO LOCAL` : 'RETIRADA NO BALCÃO'}</div>
+    <div>Cliente: ${esc(o.customer.name)}</div>${o.customer.phone ? `<div>WhatsApp: ${fmtPhone(o.customer.phone)}</div>` : ''}
     ${a ? `<div>${esc(a.street)}, ${esc(a.number)}</div><div>Bairro: ${esc(a.district)}</div>${a.complement ? `<div>Compl.: ${esc(a.complement)}</div>` : ''}${a.ref ? `<div>Ref.: ${esc(a.ref)}</div>` : ''}` : ''}
     <div class="pr-hr"></div>
     ${o.items.map(it => `<div class="pr-it"><div class="pr-row"><span class="pr-b">${it.qty}x ${esc(it.name)}</span><span>${money(it.unit * it.qty)}</span></div>${it.detail ? `<div class="pr-sub">${esc(it.detail)}</div>` : ''}${it.note ? `<div class="pr-obs">OBS: ${esc(it.note)}</div>` : ''}</div>`).join('')}
@@ -2336,6 +2581,28 @@ const ACTIONS = {
     toast(`Pedido #${o.num} cancelado.`);
   },
   print: el => printOrder(el.dataset.id),
+  'mesa-call': el => {
+    const mesa = curMesa(); if (!mesa) return;
+    const kind = el.dataset.k === 'conta' ? 'conta' : 'garcom';
+    const db = load();
+    if (!storeStatus(db.settings).open) { toast('A pizzaria está fechada no momento.'); return; }
+    if ((db.calls || []).some(c => c.table === mesa && c.kind === kind && !c.done)) { toast(kind === 'conta' ? 'A conta já foi pedida. O garçom já vem.' : 'O garçom já foi chamado. Já vamos até você.'); return; }
+    commit(d => {
+      d.calls = (d.calls || []).filter(c => !c.done || Date.now() - c.at < 86400000);
+      d.calls.push({ id: uid(), table: mesa, kind, at: Date.now(), done: false });
+    });
+    toast(kind === 'conta' ? `Conta pedida. Já levamos até a Mesa ${esc(mesa)}.` : `Garçom chamado! Já vamos até a Mesa ${esc(mesa)}.`);
+  },
+  'mesa-exit': () => {
+    try { sessionStorage.removeItem(MESA_KEY); } catch (e) {}
+    if (location.search) history.replaceState(null, '', location.pathname + location.hash);
+    if (ui.co && ui.co.type === 'table') ui.co.type = 'delivery';
+    refreshClient(false);
+  },
+  'call-done': el => { const id = el.dataset.id; commit(d => { const c = (d.calls || []).find(x => x.id === id); if (c) c.done = true; }); },
+  'close-tab': el => closeTabDialog(el.dataset.t),
+  'print-bill': el => printBill(el.dataset.t),
+  'qr-print': () => printQRs(),
   pause: el => { const pid = el.dataset.pid; commit(d => { const p = prod(d, pid); if (p) p.paused = !p.paused; }); },
   'pf-new': () => openProductForm(null),
   'pf-edit': el => openProductForm(el.dataset.pid),
@@ -2360,6 +2627,7 @@ const ACTIONS = {
     save(fresh);
     localStorage.setItem(CART_KEY, '[]');
     adm.known = new Set(fresh.orders.map(o => o.id));
+    adm.knownCalls = new Set();
     ui.statusMemo = {}; ui.progMemo = {};
     broadcast();
     refresh(false);
