@@ -202,16 +202,15 @@ ul,ol{margin:0;padding:0;list-style:none}
   .facts{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}
 }
 @media(min-width:1000px){.hero{min-height:400px}.hero-title{font-size:80px}}
-/* celular: texto numa coluna estreita à esquerda e a pizza livre à direita (igual ao computador) */
+/* celular: mesmo desenho do computador — foto no cartão inteiro com degradê vindo da esquerda e o texto junto embaixo */
 @media(max-width:759px){
-  .hero{min-height:320px}
-  .hero-media{width:54%}
-  .hero-media img{object-position:62% center}
-  .hero-media::after{background:linear-gradient(90deg,var(--dark-2) 0%,rgba(38,34,30,.6) 14%,rgba(38,34,30,0) 40%),linear-gradient(0deg,rgba(38,34,30,.5),rgba(38,34,30,0) 35%)}
-  .hero{align-items:stretch}
-  .hero-copy{max-width:50%;padding:18px 0 20px 18px;display:flex;flex-direction:column}
+  .hero{min-height:300px}
+  .hero-media{width:68%}
+  .hero-media img{object-position:42% center}
+  .hero-media::after{background:linear-gradient(90deg,var(--dark-2) 0%,rgba(38,34,30,.88) 16%,rgba(38,34,30,.4) 36%,rgba(38,34,30,0) 58%),linear-gradient(0deg,rgba(38,34,30,.55),rgba(38,34,30,0) 38%)}
+  .hero-copy{max-width:56%;padding:22px 0 22px 20px}
   .hero-hi{font-size:12.5px}
-  .hero-title{margin-top:auto;padding-top:18px;font-size:clamp(30px,8.4vw,38px);line-height:1.02}
+  .hero-title{font-size:clamp(30px,8.8vw,38px);line-height:1.02}
   .hero-cta{padding:0 16px;font-size:13px}
 }
 
@@ -1187,7 +1186,7 @@ function mountClient() {
       <div class="hero-band"><div class="wrap">
         <label class="search">${ICON.search}<input id="q" type="search" autocomplete="off" placeholder="Buscar sabor ou ingrediente" aria-label="Buscar no cardápio"><button class="search-x" type="button" data-act="clear-q" aria-label="Limpar busca" hidden>${ICON.x}</button></label>
         <section class="hero">
-          <figure class="hero-media"><picture><source media="(min-width:760px)" srcset="img/hero.webp"><img src="img/hero-tall.webp" alt="Fatia de pizza de pepperoni saindo do forno" fetchpriority="high"></picture></figure>
+          <figure class="hero-media"><picture><img src="img/hero.webp" alt="Fatia de pizza de pepperoni saindo do forno" fetchpriority="high"></picture></figure>
           <div class="hero-copy">
             <p class="hero-hi"><span id="greet">${g},</span> qual vai ser a pizza de hoje?</p>
             <h1 class="hero-title">${titleHTML}</h1>
