@@ -1978,7 +1978,9 @@ function refreshAdmin(external, force) {
   if (newOnes.length) {
     newOnes.forEach(o => { adm.flash.add(o.id); setTimeout(() => adm.flash.delete(o.id), 2800); });
     ding();
-    toast(newOnes.length > 1 ? `${newOnes.length} novos pedidos` : `Novo pedido #${newOnes[0].num} — ${esc(newOnes[0].customer.name)}`);
+    // pedido de mesa: o aviso já diz a mesa e o que foi pedido (ex.: "Mesa 5: Calabresa Grande, borda Catupiry")
+    const itemsLine = o => o.items.map(i => `${i.qty > 1 ? i.qty + '× ' : ''}${i.name.replace(' · ', ' ')}${i.detail ? ', ' + i.detail.charAt(0).toLowerCase() + i.detail.slice(1) : ''}`).join(' + ');
+    toast(newOnes.length > 1 ? `${newOnes.length} novos pedidos` : newOnes[0].type === 'table' ? `<b>Mesa ${esc(newOnes[0].table)}:</b> ${esc(itemsLine(newOnes[0]))}` : `Novo pedido #${newOnes[0].num} — ${esc(newOnes[0].customer.name)}`);
   }
   // chamados das mesas (garçom / conta)
   const freshCalls = (db.calls || []).filter(c => !adm.knownCalls.has(c.id));
